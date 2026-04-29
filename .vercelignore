@@ -1,0 +1,4 @@
+.figma/
+.claude/
+node_modules/
+.next/
